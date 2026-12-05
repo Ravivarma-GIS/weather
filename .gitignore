@@ -1,0 +1,42 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual Environment
+venv/
+.env
+
+# Data and caches
+data/cache/
+data/raw/
+data/raw_grib/
+data/processed/
+data/database/
+*.tif
+*.tif.aux.xml
+*.grib2
+*.grib2.idx
+*.npz
+
+# Logs & Test outputs
+*.log
+*.pid
+test_out/
+
+# Node.js
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Temporary / OS files
+.DS_Store
+Thumbs.db
+~$*
+*.tmp
+
+
+*.dump
+data/logs/
+data/processed/
